@@ -3,6 +3,7 @@ package com.produits.demo.models;
 import java.io.*;
 
 import jakarta.annotation.*;
+import lombok.*;
 import jakarta.persistence.*;
 import lombok.*;
 import java.util.*;
@@ -21,7 +22,7 @@ public class ClientEntity implements Serializable{
 
     @Column(nullable = false)
     private String nom;
-    
+
     @Column(nullable = false)
     private String prenom;
 

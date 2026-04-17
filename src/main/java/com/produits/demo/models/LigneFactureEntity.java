@@ -1,9 +1,11 @@
 package com.produits.demo.models;
 
 import java.io.*;
+import java.math.BigDecimal;
 
 import jakarta.annotation.*;
 import jakarta.persistence.*;
+import lombok.*;
 
 
 

@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import lombok.*;
 import java.io.*;
 import java.sql.Date;
+import java.util.List;
 
 
 @Entity
@@ -23,7 +24,7 @@ public class FactureEntity implements Serializable {
     @Column(nullable = false)
     private String ref;
 
-    @Column(nullable = false, name = "date_creation_facture");
+    @Column(nullable = false, name = "date_creation_facture")
     private Date date;
 
 
@@ -32,5 +33,5 @@ public class FactureEntity implements Serializable {
      
 
     @OneToMany(mappedBy = "facture", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
-    pivate List<LigneFactureEntity> factureEntities;
+    private List<LigneFactureEntity> factureEntities;
 }
