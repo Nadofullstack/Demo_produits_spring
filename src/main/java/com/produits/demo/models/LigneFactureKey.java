@@ -1,12 +1,10 @@
 package com.produits.demo.models;
 
 import java.io.*;
-import java.util.*;
-
-import jakarta.annotation.*;
 import jakarta.persistence.*;
-import lombok.*;
 
+
+@Embeddable
 public class LigneFactureKey implements Serializable{
     
 

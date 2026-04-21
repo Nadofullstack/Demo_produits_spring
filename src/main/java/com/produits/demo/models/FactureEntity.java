@@ -29,6 +29,7 @@ public class FactureEntity implements Serializable {
 
 
     @ManyToOne
+    @JoinColumn(name = "client_id", nullable = false)
     private ClientEntity client;
      
 

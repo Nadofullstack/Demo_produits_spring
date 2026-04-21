@@ -5,10 +5,9 @@ import java.io.*;
 import jakarta.annotation.*;
 import lombok.*;
 import jakarta.persistence.*;
-import lombok.*;
+
 import java.util.*;
 
-import java.io.*;
 
 @Entity 
 @Table(name = "clients")
@@ -30,8 +29,6 @@ public class ClientEntity implements Serializable{
     private String telephone;
 
     @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
-    @JoinColumn(name = "client_id")
-    
     private List<FactureEntity> factures;
 
 
