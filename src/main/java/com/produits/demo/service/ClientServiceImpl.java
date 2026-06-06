@@ -3,18 +3,29 @@ package com.produits.demo.service;
 import com.produits.demo.dto.ClientRequestDto;
 import com.produits.demo.dto.ClientResponseDto;
 import org.springframework.stereotype.Service;
+import org.modelMapper.ModelMapper;
 
-@Service
+@Service()
 public class ClientServiceImpl implements ClientService {
+    private ClientDoa clientDao;
+    private ModelMapper modelMapper;
+
+    public ClientServiceImpl(ClientDao, ModelMapper modelMapper) {
+        this.clientDao = clientDao;
+        this.modelMapper = modelMapper;
+    }
 
     @Override
     public ClientResponseDto save(ClientRequestDto clientRequestDto) {
-        return null;
+        ClientEntity clientEntity = modelMapper.map(clientRequestDto, ClientEntity.class);
+        ClientEntity saved = clientDao.save(clientEntity);
+        return modelMapper.map(saved, ClientResponseDto.class);
     }
 
     @Override
     public ClientResponseDto findById(Integer id) {
-        return null;
+        ClientEntity clientEntity = clientDao.findById(id).orElseThrow(()->new RuntimeException("Client not found"))
+        return modelMapper.map(clientEntity, ClientResponseDto.class)
     }
 
     @Override

@@ -10,4 +10,10 @@ class DemoApplicationTests {
 	void contextLoads() {
 	}
 
+	@Bean
+
+	public ModelMapper modelMpapper() {
+		return new ModelMapper();
+	}
+
 }
