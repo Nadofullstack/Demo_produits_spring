@@ -24,7 +24,7 @@ public class LigneFactureEntity implements Serializable{
     @MapsId("factureId")
     @JoinColumn(name = "facture_id")
     private FactureEntity facture;
-  
+ 
 
     @ManyToOne
     @MapsId("produitId")

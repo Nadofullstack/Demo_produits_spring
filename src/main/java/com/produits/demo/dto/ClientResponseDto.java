@@ -1,0 +1,14 @@
+package com.produits.demo.dto;
+
+
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class ClientResponseDto {
+
+    private Integer id;
+    private String nom;
+    private String prenom;
+    private String telephone;
+}
