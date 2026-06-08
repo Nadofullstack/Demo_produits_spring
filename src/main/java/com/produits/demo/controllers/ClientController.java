@@ -8,11 +8,28 @@ import org.springframework.web.bind.annotation.RestController;
 
 
 @RestController
-@RequestMapping("/clients")
+@RequestMapping("clients")
 public class ClientController {
 
+    privae ClientService clientService;
 
-    @Autowired
-    @Qualifier("impl2")
-    private ClientService clientService;
+    public ClientController(ClientService clientService) {
+        this.clientService = clientService;
+    }
+
+
+    @GetMapping("")
+    public List<ClientResponseDto> getClient() {
+        return clientService.findAll();
+    }
+
+    @PostMapping("")
+    public ClientResponseDto save(@RequestBody() ClientResponseDto clientResponseDto) {
+        return clientService.save(clientResponseDto);
+    }
+
+
+    // @Autowired
+    // @Qualifier("impl2")
+    // private ClientService clientService;
 }

@@ -15,4 +15,6 @@ public interface ClientService {
    void delete(Integer id);
 
    ClientResponseDto update(ClientRequestDto clientRequestDto, Integer id );
+
+   List<ClientRequestDto> findAll();
 }

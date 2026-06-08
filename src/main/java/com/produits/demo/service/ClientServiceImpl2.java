@@ -22,7 +22,12 @@ public class ClientServiceImpl2 implements ClientService {
     }
 
     @Override
-    public public void delete (Integer id) {
+    public void delete (Integer id) {
 
+    }
+
+    @Override
+    public ClientTResponseDto update(ClientRequestDto clientRequestDto, Integer id ){
+        return null;
     }
 }

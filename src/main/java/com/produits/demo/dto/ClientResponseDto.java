@@ -1,6 +1,6 @@
 package com.produits.demo.dto;
 
-
+import lombok.*;
 
 @Data
 @AllArgsConstructor

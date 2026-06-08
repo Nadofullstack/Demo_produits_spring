@@ -10,4 +10,9 @@ public class DemoApplication {
 		SpringApplication.run(DemoApplication.class, args);
 	}
 
+	@Bean
+	public ModelMapper modelMpapper() {
+		return new ModelMapper();
+	}
+
 }
