@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class ClientController {
 
     privae ClientService clientService;
-
+                        
     public ClientController(ClientService clientService) {
         this.clientService = clientService;
     }
